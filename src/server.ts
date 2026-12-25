@@ -11,6 +11,9 @@ import dashboardRouter from "./dashboard";
 dotenv.config();
 
 const app = express();
+app.get("/", (req, res) => {
+  res.send("Prowider Backend is Working Successfully!");
+});
 const server = http.createServer(app);
 
 const allowedOrigins = [
